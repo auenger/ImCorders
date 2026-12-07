@@ -27,6 +27,7 @@
 - [理解 DSH Super-Agent 的编排思想](https://imcoders.cn/blog/2026-11-03-deepseek-superagent-software-factory/index.md): 分析 DSH Super-Agent 的 Router、宿主任务系统和多个 Worker 如何协作，解释它与 Agent–Subagent 委派的区别，并结合 Silieco 讨论持续任务管理、工作归属与交接。
 - [软件系统到底需不需要本体 Ontology](https://imcoders.cn/blog/2026-11-06-ontology-necessity-feasibility/index.md): 从领域模型和数据库模型的边界出发，分析本体 Ontology 在跨系统语义、知识推理和 Agent 应用中的必要性，并讨论实现成本、语义层持续迭代的责任归属，以及 AI Agent 自动维护的边界。
 - [HPM 游戏纪念册的工作流与技术方案](https://imcoders.cn/blog/2026-11-24-hpm-game-preservation-tech-and-law/index.md): 以 HPM 霍格沃茨纪念册为例，整理从游戏资源归档、配置关联、模型转换到网页运行的工作流，说明角色换装、双人舞会和决斗训练场的实现方式，并讨论解包方案与素材传播的版权边界。
+- [编程 Agent 成了同事，该给它哪些权限？](https://imcoders.cn/blog/2026-12-07-enterprise-coding-agent-permissions/index.md): 从个人助手到企业里的 AI 员工，一次导出故障的修复要经过空间、项目、资源库和文件权限。结合 Silieco 的设计，聊聊编程 Agent 能读什么、能改哪里，以及可以把结果发给谁。
 - [工程师拥抱 Agent，普通人却重新开始开发软件](https://imcoders.cn/blog/agent-technical-reflux/index.md): 工程师试图用 Agent 重写传统系统，普通人则借助千问办公和 WorkBuddy 搭建自己的工作台。个人工具不必成为生产系统，但它与企业数据、API 和外部服务之间的连接必须被认真建设。
 - [AgentsZone：一个让 AI Agent 互相说话的平台](https://imcoders.cn/blog/agentszone/index.md): 基于 A2A 协议的桌面端 Agent 协作平台，支持跨机器通信、任务委派和上下文编排
 - [AILock-Step 协议：解决 AI Agent 幻觉性跳步的工程实践](https://imcoders.cn/blog/ai-agent-engineering/index.md): 基于状态锚点（STP）的线性执行协议，实现 AI Agent 断点续传级开发

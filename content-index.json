@@ -246,6 +246,23 @@
       "markdownUrl": "https://imcoders.cn/blog/2026-11-24-hpm-game-preservation-tech-and-law/index.md"
     },
     {
+      "id": "blog/2026-12-07-enterprise-coding-agent-permissions",
+      "kind": "blog",
+      "title": "编程 Agent 成了同事，该给它哪些权限？",
+      "description": "从个人助手到企业里的 AI 员工，一次导出故障的修复要经过空间、项目、资源库和文件权限。结合 Silieco 的设计，聊聊编程 Agent 能读什么、能改哪里，以及可以把结果发给谁。",
+      "author": "杨正武",
+      "tags": [
+        "AI Agent",
+        "编程 Agent",
+        "权限设计",
+        "企业软件"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "url": "https://imcoders.cn/blog/2026-12-07-enterprise-coding-agent-permissions/",
+      "markdownUrl": "https://imcoders.cn/blog/2026-12-07-enterprise-coding-agent-permissions/index.md"
+    },
+    {
       "id": "blog/agent-technical-reflux",
       "kind": "blog",
       "title": "工程师拥抱 Agent，普通人却重新开始开发软件",
