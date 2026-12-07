@@ -248,18 +248,19 @@
     {
       "id": "blog/2026-12-07-enterprise-coding-agent-permissions",
       "kind": "blog",
-      "title": "编程 Agent 成了同事，该给它哪些权限？",
-      "description": "从个人助手到企业里的 AI 员工，一次导出故障的修复要经过空间、项目、资源库和文件权限。结合 Silieco 的设计，聊聊编程 Agent 能读什么、能改哪里，以及可以把结果发给谁。",
+      "title": "AI 员工能独立干活以后，权限该怎么分？",
+      "description": "财务让 Cindy 核对银行流水，销售问同一笔款到了没有。沿着这笔回款，看企业怎样给 AI 员工分配岗位、文件、运行环境和服务权限，以及换人对话时怎样保护数据。",
       "author": "杨正武",
       "tags": [
         "AI Agent",
-        "编程 Agent",
+        "AI 员工",
         "权限设计",
         "企业软件"
       ],
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "updatedAt": "2026-12-07T00:00:00.000Z",
       "url": "https://imcoders.cn/blog/2026-12-07-enterprise-coding-agent-permissions/",
+      "image": "/blog-images/ai-employee-permissions/delegation.png",
       "markdownUrl": "https://imcoders.cn/blog/2026-12-07-enterprise-coding-agent-permissions/index.md"
     },
     {
